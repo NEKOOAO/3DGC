@@ -2,13 +2,18 @@
 #
 # Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
 #
-/[Ll]ibrary/
-/[Tt]emp/
-/[Oo]bj/
-/[Bb]uild/
-/[Bb]uilds/
-/[Ll]ogs/
-/[Uu]ser[Ss]ettings/
+/3DCGHW/[Ll]ibrary/
+/3DCGHW/[Tt]emp/
+/3DCGHW/[Oo]bj/
+/3DCGHW/[Bb]uild/
+/3DCGHW/[Bb]uilds/
+/3DCGHW/[Ll]ogs/
+/3DCGHW/[Uu]ser[Ss]ettings/
+/3DCGHW/Temp/
+/3DCGHW/Library/
+/3DCGHW/Logs/
+/3DCGHW/Obj/
+/3DCGHW/Build/
 
 # MemoryCaptures can get excessive in size.
 # They also could contain extremely sensitive data
@@ -60,7 +65,7 @@ sysinfo.txt
 *.aab
 *.unitypackage
 *.app
-
+*.
 # Crashlytics generated file
 crashlytics-build.properties
 
